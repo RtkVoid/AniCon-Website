@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - AniCon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+
+    <header>
+      <div class="container">
+        <nav class="nav">
+          <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+            <i class="fas fa-times"></i>
+          </div>
+          <a href="index.html" class="logo"><span class="logo-text">AniCon</span></a>
+          <ul class="nav-list">
+            <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="schedule.html" class="nav-link">Schedule</a></li>
+            <li class="nav-item"><a href="prize.html" class="nav-link">Prizes</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="q&a.html" class="nav-link">Q&amp;A</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero2">
+      <div class="container">
+        <h2 class="sub-headline">
+          <span class="first-letter">C</span>ontact Us
+        </h2>
+      </div>
+    </section>
+
+    <section class="contact-us">
+      <div class="row">
+        <div class="contact-col">
+          <div>
+            <i class="fa fa-home"></i>
+            <h5>35 Sherwood Rd, E14 9GA,<br>London, United Kingdom</h5>
+          </div>
+          <div>
+            <i class="fa fa-phone"></i>
+            <h5>
+              <p>Monday to Saturday, 10am to 6pm</p>
+              07882 223 132
+            </h5>
+          </div>
+          <div>
+            <i class="fa fa-envelope"></i>
+            <h5>
+              <p>Email us your query</p>
+              ttshopov@gmail.com
+            </h5>
+          </div>
+        </div>
+        <div class="contact-col">
+          <!--
+            Formspree setup:
+            1. Sign up free at https://formspree.io
+            2. Create a new form and copy your unique endpoint URL
+            3. Replace "YOUR_FORM_ID" below with your actual form ID
+            e.g. action="https://formspree.io/f/abcdefgh"
+          -->
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <input type="text" name="name" placeholder="Enter your name" required>
+            <input type="email" name="email" placeholder="Enter email address" required>
+            <input type="text" name="subject" placeholder="Enter your subject" required>
+            <textarea rows="8" name="message" placeholder="Message" required></textarea>
+            <button type="submit" class="btn cta-btn contact-submit-btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="back-to-top">
+          <a href="#"><i class="fas fa-chevron-up"></i></a>
+        </div>
+        <div class="footer-content">
+          <div class="footer-content-about animate-top">
+            <h4>AniCon</h4>
+            <div class="asterisk"><i class="fas fa-asterisk"></i></div>
+          </div>
+          <div class="footer-content-divider animate-bottom">
+            <div class="social-media">
+              <h4>Follow along</h4>
+              <ul class="social-icons">
+                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                <li><a href="#"><i class="fab fa-facebook-square"></i></a></li>
+                <li><a href="#"><i class="fab fa-pinterest"></i></a></li>
+                <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+              </ul>
+            </div>
+            <div class="newsletter-container">
+              <h4>Newsletter</h4>
+              <form class="newsletter-form" action="#" method="post">
+                <input type="email" class="newsletter-input" placeholder="Your email address...">
+                <button class="newsletter-btn" type="submit">
+                  <i class="fas fa-envelope"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
